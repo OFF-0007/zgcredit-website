@@ -86,7 +86,7 @@ export default function Leadership() {
                <Users className="text-secondary w-4 h-4" />
                <span className="text-[10px] font-black uppercase tracking-[0.3em]">Board of Governance</span>
             </div>
-            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold mb-6 leading-tight tracking-tighter">
+            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold text-white mb-6 leading-tight tracking-tighter">
               The <span className="text-gradient-gold">Visionaries.</span>
             </h1>
             <p className="text-lg md:text-2xl text-platinum/70 leading-relaxed max-w-3xl font-medium">

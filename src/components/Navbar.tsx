@@ -2,8 +2,9 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, ChevronDown, ShieldCheck, ArrowRight } from "lucide-react";
+import { Menu, X, ChevronDown, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -42,8 +43,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-4 group">
-            <div className="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center text-white shadow-lg group-hover:rotate-12 transition-transform duration-500">
-               <ShieldCheck size={24} />
+            <div className="w-12 h-12 rounded-xl bg-white overflow-hidden flex items-center justify-center shadow-lg group-hover:rotate-12 transition-transform duration-500 relative">
+              <Image 
+                src="/logo.png" 
+                alt="ZG Thrift Logo" 
+                width={48} 
+                height={48}
+                className="object-contain p-0.5"
+              />
             </div>
             <div className="flex flex-col">
               <span className="text-xl font-black tracking-tighter text-white">

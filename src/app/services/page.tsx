@@ -50,7 +50,7 @@ export default function Services() {
                <Zap className="text-secondary w-4 h-4" />
                <span className="text-[10px] font-black uppercase tracking-[0.3em]">Financial Products</span>
             </div>
-            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold mb-6 leading-tight tracking-tighter">
+            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold text-white mb-6 leading-tight tracking-tighter">
               Wealth <span className="text-gradient-gold">Solutions.</span>
             </h1>
             <p className="text-base md:text-xl text-platinum/70 leading-relaxed max-w-3xl mx-auto font-medium">

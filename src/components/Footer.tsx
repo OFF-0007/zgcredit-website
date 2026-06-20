@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ShieldCheck, MapPin, Phone, Mail, Users, Globe, Info } from "lucide-react";
+import Image from "next/image";
+import { MapPin, Phone, Mail, Users, Globe, Info } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,8 +13,14 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center gap-2">
-              <div className="bg-primary p-1.5 rounded-lg border border-secondary/30">
-                <ShieldCheck className="text-secondary w-6 h-6" />
+              <div className="w-12 h-12 rounded-xl overflow-hidden bg-white flex items-center justify-center border border-secondary/30 relative">
+                <Image 
+                  src="/logo.png" 
+                  alt="ZG Thrift Logo" 
+                  width={48} 
+                  height={48} 
+                  className="object-contain p-0.5"
+                />
               </div>
               <div className="flex flex-col">
                 <span className="font-bold text-xl leading-none text-white">
@@ -88,7 +95,7 @@ export default function Footer() {
               </li>
               <li className="flex gap-3 text-gray-400">
                 <Phone className="text-secondary shrink-0" size={20} />
-                <span className="text-sm">+91 98648 50992</span>
+                <span className="text-sm">+91 98648 50993</span>
               </li>
               <li className="flex gap-3 text-gray-400">
                 <Mail className="text-secondary shrink-0" size={20} />

@@ -21,7 +21,7 @@ export default function Contact() {
                <Headphones className="text-secondary w-4 h-4" />
                <span className="text-[10px] font-black uppercase tracking-[0.3em]">Support Center</span>
             </div>
-            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold mb-6 leading-tight tracking-tighter">
+            <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold text-white mb-6 leading-tight tracking-tighter">
               Get in <span className="text-gradient-gold">Touch.</span>
             </h1>
             <p className="text-lg md:text-2xl text-platinum/70 leading-relaxed max-w-3xl font-medium">
@@ -44,7 +44,7 @@ export default function Contact() {
             <div className="space-y-8">
               {[
                 { icon: <MapPin />, label: "Headquarters", value: "Vill-No-1 Kandhbari, P.O.-Mukalmua, Dist-Nalbari, Assam, 781126" },
-                { icon: <Phone />, label: "Call Us", value: "+91 98648 50992" },
+                { icon: <Phone />, label: "Call Us", value: "+91 98648 50993" },
                 { icon: <Mail />, label: "Email Support", value: "zgthriftandcredit@gmail.com" },
                 { icon: <Clock />, label: "Working Hours", value: "Mon - Sat: 10:00 AM - 05:00 PM" },
               ].map((item, i) => (
@@ -68,7 +68,7 @@ export default function Contact() {
                <div className="relative z-10 space-y-6">
                   <h4 className="text-2xl font-bold tracking-tighter">Emergency Support?</h4>
                   <p className="text-blue-100/50 font-medium">For urgent matters regarding your account, call our 24/7 hotline.</p>
-                  <div className="text-3xl font-bold text-secondary">+91 98648 50992</div>
+                  <div className="text-3xl font-bold text-secondary">+91 98648 50993</div>
                </div>
             </div>
           </div>

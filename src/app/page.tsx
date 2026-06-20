@@ -295,7 +295,7 @@ export default function Home() {
                   <div className="w-9 h-9 rounded-full bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
                     <Phone size={16} />
                   </div>
-                  <p className="text-gray-500 font-bold text-base">+91 98648 50992</p>
+                  <p className="text-gray-500 font-bold text-base">+91 98648 50993</p>
                 </div>
               </div>
               <Link href="/contact" className="btn-premium bg-primary text-white inline-flex shadow-lg text-sm">Get Directions</Link>

@@ -36,7 +36,7 @@ export default function RootLayout({
     "name": "ZG Thrift and Credit Co-operative Society",
     "description": "Financial inclusion, community savings, and affordable credit for members.",
     "url": "https://www.zgthrift.com",
-    "telephone": "+91 98648 50992",
+    "telephone": "+91 98648 50993",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Vill-No-1 Kandhbari",
