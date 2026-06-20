@@ -11,13 +11,13 @@ const leaders = [
     name: "Mainul Hoque",
     role: "President",
     bio: "Driving the strategic vision and regulatory excellence of the society since its inception.",
-    img: "/images/Mainul Hoque, President.jpeg"
+    img: "/images/mainul-hoque-president.jpeg"
   },
   {
     name: "Saddam Hussain",
     role: "Secretary",
     bio: "Ensuring operational transparency and maintaining the highest standards of member welfare.",
-    img: "/images/Saddam Hussain, Secretary.jpeg"
+    img: "/images/saddam-hussain-secretary.jpeg"
   },
   {
     name: "SOYED MUNJUR HASSAN",
