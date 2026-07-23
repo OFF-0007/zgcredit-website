@@ -25,12 +25,7 @@ const leaders = [
     bio: "Expertly managing fund allocation and ensuring the long-term financial health of our community.",
     img: "/images/SOYED MUNJUR HASSAN.jpeg"
   },
-  {
-    name: "Shahadat Hussain Talukdar",
-    role: "Executive Member",
-    bio: "Overseeing membership growth and strategic partnerships across Nalbari.",
-    img: "/images/Shahadat Hussain Talukdar.jpeg"
-  },
+
   {
     name: "Rashid Ali",
     role: "Executive Member",
@@ -43,12 +38,7 @@ const leaders = [
     bio: "Providing oversight on administrative compliance and member services.",
     img: "/images/Rejaul karim.jpeg"
   },
-  {
-    name: "Rafiqul Islam",
-    role: "Executive Member",
-    bio: "Driving innovation in savings schemes and doorstep collection services.",
-    img: "/images/Rafiqul Islam.jpeg"
-  },
+
   {
     name: "Farid Ali",
     role: "Member",

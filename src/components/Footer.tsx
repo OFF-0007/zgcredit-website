@@ -35,7 +35,7 @@ export default function Footer() {
               Empowering our community through financial inclusion, community savings, and affordable credit solutions since 2025.
             </p>
             <div className="text-xs text-secondary font-semibold">
-              Reg No: CNTC.413/2025-2026/45
+              Reg No: CNTC.413/2025-2026
             </div>
             <div className="flex gap-4">
               <Link href="#" className="hover:text-secondary transition-colors"><Globe size={20} /></Link>
@@ -93,10 +93,7 @@ export default function Footer() {
                   Vill-No-1 Kandhbari, PO-Kandhbari, PS Mukalmua, District Nalbari, Assam.
                 </span>
               </li>
-              <li className="flex gap-3 text-gray-400">
-                <Phone className="text-secondary shrink-0" size={20} />
-                <span className="text-sm">+91 98648 50993</span>
-              </li>
+
               <li className="flex gap-3 text-gray-400">
                 <Mail className="text-secondary shrink-0" size={20} />
                 <span className="text-sm">zgthriftandcredit@gmail.com</span>

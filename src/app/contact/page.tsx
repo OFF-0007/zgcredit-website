@@ -44,7 +44,6 @@ export default function Contact() {
             <div className="space-y-8">
               {[
                 { icon: <MapPin />, label: "Headquarters", value: "Vill-No-1 Kandhbari, P.O.-Mukalmua, Dist-Nalbari, Assam, 781126" },
-                { icon: <Phone />, label: "Call Us", value: "+91 98648 50993" },
                 { icon: <Mail />, label: "Email Support", value: "zgthriftandcredit@gmail.com" },
                 { icon: <Clock />, label: "Working Hours", value: "Mon - Sat: 10:00 AM - 05:00 PM" },
               ].map((item, i) => (
@@ -68,7 +67,7 @@ export default function Contact() {
                <div className="relative z-10 space-y-6">
                   <h4 className="text-2xl font-bold tracking-tighter">Emergency Support?</h4>
                   <p className="text-blue-100/50 font-medium">For urgent matters regarding your account, call our 24/7 hotline.</p>
-                  <div className="text-3xl font-bold text-secondary">+91 98648 50993</div>
+                  <div className="text-3xl font-bold text-secondary">zgthriftandcredit@gmail.com</div>
                </div>
             </div>
           </div>
