@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: "ZG Thrift and Credit Co-operative Society | Nalbari",
     template: "%s | ZG Thrift and Credit"
   },
-  description: "Empowering our community through financial inclusion, community savings, and affordable credit solutions. Based in Nalbari, Assam. Reg No: CNTC.413/2025-2026/45",
+  description: "Empowering our community through financial inclusion, community savings, and affordable credit solutions. Based in Nalbari, Assam. Reg No: CNTC.413/2025-2026",
   keywords: ["Thrift and Credit", "Co-operative Society", "Nalbari", "Assam", "Savings", "Loans", "FD", "RD", "Financial Inclusion"],
   openGraph: {
     title: "ZG Thrift and Credit Co-operative Society",
@@ -36,7 +36,7 @@ export default function RootLayout({
     "name": "ZG Thrift and Credit Co-operative Society",
     "description": "Financial inclusion, community savings, and affordable credit for members.",
     "url": "https://www.zgthrift.com",
-    "telephone": "+91 98648 50992",
+
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Vill-No-1 Kandhbari",

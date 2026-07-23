@@ -258,7 +258,7 @@ export default function Home() {
            
            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               {[
-                { q: "Is ZG Thrift govt. registered?", a: "Yes, we are registered under No: CNTC.413/2025-2026/45, operating under the RCS, Assam." },
+                { q: "Is ZG Thrift govt. registered?", a: "Yes, we are registered under No: CNTC.413/2025-2026, operating under the RCS, Assam." },
                 { q: "How to apply for a loan?", a: "Visit our office with basic KYC docs or apply through our portal." },
                 { q: "What is the FD rate?", a: "We offer competitive rates up to 9.2% p.a. for all members." },
                 { q: "Who can join the society?", a: "Any permanent resident of Nalbari district with valid KYC can apply for membership." }
@@ -291,12 +291,7 @@ export default function Home() {
                     Dist-Nalbari, Assam, 781126
                   </p>
                 </div>
-                <div className="flex items-center gap-3 justify-center lg:justify-start">
-                  <div className="w-9 h-9 rounded-full bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
-                    <Phone size={16} />
-                  </div>
-                  <p className="text-gray-500 font-bold text-base">+91 98648 50992</p>
-                </div>
+
               </div>
               <Link href="/contact" className="btn-premium bg-primary text-white inline-flex shadow-lg text-sm">Get Directions</Link>
             </div>
